@@ -6,4 +6,4 @@ command: git
 args:
   - "--version"
 env:
-  DEMO_TOKEN: "{{lumen-secret:demo-token}}"
+  DEMO_TOKEN: "{{lumen-secret:DEMO_TOKEN}}"
