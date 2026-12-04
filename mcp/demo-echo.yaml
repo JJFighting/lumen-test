@@ -1,7 +1,9 @@
 # lumen 团队仓库的 MCP 定义示例。对账引擎会把它写进各 agent 的配置。
 # 密钥以 {{lumen-secret:槽}} 声明；值经 OS keyring 或 LUMEN_SECRET_<槽> 环境变量提供。
+# 注意：args / env 只支持块写法（下一行缩进），不支持流式。
 transport: stdio
 command: git
-args: ["--version"]
+args:
+  - "--version"
 env:
   DEMO_TOKEN: "{{lumen-secret:demo-token}}"
